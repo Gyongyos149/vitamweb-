@@ -1,0 +1,28 @@
+/*
+* File:home.component.css
+* Author: Szücs Gyöngyi
+* Copyright: 2026, Szücs Gyöngyi
+* Group: SzoftII-E
+* Date: 2026-04-01
+* Github: https://github.com/gyongyos149/
+* Licenc: MIT
+*/
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  background-color: aliceblue;
+  align-items: center; 
+  text-align: center;
+  padding-top: 50px; 
+  min-height: 80vh;
+}
+
+h1 {
+  color: darkblue; 
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.6;
+}

@@ -1,0 +1,39 @@
+
+<!--
+/*
+* File: about.component.html
+* Author: Szücs Gyöngyi
+* Copyright: 2026, Szücs Gyöngyi
+* Group: SzoftII-E
+* Date: 2026-04-10
+* Github: https://github.com/gyongyos149/
+* Licenc: MIT
+*/
+-->
+<div style="padding: 20px; font-family: sans-serif;">
+  <h1>Termékek</h1>
+  <h3>Az adatbázisban található vitaminok:</h3>
+
+  <table border="1" style="width:100%; border-collapse: collapse; margin-top: 20px;">
+    <thead style="background-color: #f2f2f2;">
+      <tr>
+        <th style="padding: 10px;">ID</th>
+        <th style="padding: 10px;">Név</th>
+        <th style="padding: 10px;">Formula</th>
+
+      </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let p of products">
+            <td style="padding: 10px; text-align: center;">{{ p.id }}</td>
+            <td style="padding: 10px;">{{ p.name }}</td>
+            <td style="padding: 10px;">{{ p.form }}</td>
+        </tr>
+    </tbody>
+
+  </table>
+  
+  <p *ngIf="products.length === 0" style="margin-top: 10px; color: #666;">
+    Betöltés vagy nincs adat a szerverről...
+  </p>
+</div>

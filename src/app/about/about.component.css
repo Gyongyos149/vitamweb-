@@ -1,0 +1,61 @@
+/*
+* File:about.component.css
+* Author: Szücs Gyöngyi
+* Copyright: 2026, Szücs Gyöngyi
+* Group: SzoftII-E
+* Date: 2026-04-01
+* Github: https://github.com/gyongyos149/
+* Licenc: MIT
+*/
+.container {
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  min-height: 100vh;
+  background-color: aliceblue;
+}
+
+.product-card {
+  background:aliceblue;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 800px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: #c3002f;
+  color: white;
+  text-align: left;
+  padding: 12px;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  color: #444;
+}
+
+tr:hover {
+  background-color: #f9f9f9;
+}
+
+.loading {
+  text-align: center;
+  padding: 20px;
+  color:aliceblue;
+  font-style: italic;
+}

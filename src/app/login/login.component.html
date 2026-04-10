@@ -1,0 +1,30 @@
+<!--
+/*
+* File: login.component.html
+* Author: Szücs Gyöngyi
+* Copyright: 2026, Szücs Gyöngyi
+* Group: SzoftII-E
+* Date: 2026-04-10
+* Github: https://github.com/gyongyos149/
+* Licenc: MIT
+*/
+-->
+<div class="login-wrapper">
+  <div class="login-card">
+    <h1>Belépés</h1>
+    
+    <form [formGroup]="loginForm" (ngSubmit)="login()">
+      <div class="form-group">
+        <label for="username">Felhasználónév</label>
+        <input type="text" id="username" formControlName="username" placeholder="Add meg a neved">
+      </div>
+
+      <div class="form-group">
+        <label for="password">Jelszó</label>
+        <input type="password" id="password" formControlName="password" placeholder="••••••••">
+      </div>
+
+      <button type="submit" [disabled]="loginForm.invalid">Belépés</button>
+    </form>
+  </div>
+</div>
