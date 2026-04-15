@@ -8,30 +8,35 @@
 * Github: https://github.com/gyongyos149/
 * Licenc: MIT
 */
-
-import { Component, OnInit, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { ApiService } from '../services/api';
+import { Component, inject } from '@angular/core';
+import { ProductsService } from '../shared/products.service';
 
 @Component({
-  selector: 'app-product',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './product.component.html',
-  styleUrls: ['./product.component.css']
+  selector: 'app-products',
+  imports: [],
+  templateUrl: './products.component.html',
+  styleUrl: './products.component.css',
 })
-export class ProductComponent implements OnInit {
-  private api = inject(ApiService);
-  products: any[] = [];
+export class ProductsComponent {
 
-  ngOnInit(): void {
-    this.api.getProducts().subscribe({
-      next: (data) => {
-        this.products = data;
-      },
-      error: (err) => {
-        console.error('Hiba a termékek betöltésekor:', err);
-      }
-    });
+  productsService=inject(ProductsService)
+
+  products:any
+
+  ngOnInit() {
+    this.getProducts()
   }
+
+  getProducts() {
+    this.productsService.getProducts().subscribe({
+      next: (result:any) => {
+        console.log(result.data)
+        this.products=result.data
+      },
+      error: () => {
+        console.log('hiba')
+      }
+    })
+  }
+
 }

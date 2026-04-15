@@ -7,33 +7,14 @@
 * Github: https://github.com/gyongyos149/
 * Licenc: MIT
 */
-import { Component, OnInit, inject } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { ApiService } from '../services/api';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-about',
-  standalone: true,
-  imports: [CommonModule],
-  templateUrl: './about.component.html'
+  imports: [],
+  templateUrl: './about.component.html',
+  styleUrl: './about.component.css',
 })
-export class AboutComponent implements OnInit {
-  private api = inject(ApiService);
-  products: any[] = []; // Ennek a neve ugyanaz kell legyen, mint a HTML-ben!
+export class AboutComponent {
 
-  // src/app/about/about.component.ts
-
-ngOnInit() {
-  this.api.getProducts().subscribe({
-    next: (res: any) => {
-      // Itt a trükk: a 'res' helyett a 'res.data'-t adjuk oda!
-      this.products = res.data; 
-      console.log('Megjöttek a vitaminok:', this.products);
-    },
-    error: (err) => {
-      console.error('Hiba történt:', err);
-    }
-  });
-}
-     
 }

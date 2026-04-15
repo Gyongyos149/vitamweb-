@@ -1,2 +1,2 @@
-import { Host } from "@angular/core";
+export const environment = {};
 

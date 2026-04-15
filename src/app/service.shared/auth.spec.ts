@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
 
-import { Auth } from './auth';
+import { ServiceShared/auth } from './service.shared/auth';
 
-describe('Auth', () => {
-  let service: Auth;
+describe('ServiceShared/auth', () => {
+  let service: ServiceShared/auth;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(Auth);
+    service = TestBed.inject(ServiceShared/auth);
   });
 
   it('should be created', () => {
